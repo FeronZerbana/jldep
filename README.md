@@ -16,8 +16,6 @@ Essa ferramenta foi construída visando a facilidade do uso para construção de
 jldep init meu-projeto
 ```
 
-Se o nome for omitido, o projeto será criado como `my-app`. A estrutura inicial contém:
-
 O arquivo `jldep.xml` guarda o nome e a versão do projeto, a classe principal, os diretórios utilizados e as dependências registradas.
 
 ### Adicionar uma dependência local
